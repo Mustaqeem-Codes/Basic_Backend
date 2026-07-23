@@ -1,0 +1,16 @@
+{
+  "name": "BASIC_BACKEND",
+  "version": "1.0.0",
+  "description": "A basic backend app",
+  "license": "ISC",
+  "author": "Mustaqeem",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
